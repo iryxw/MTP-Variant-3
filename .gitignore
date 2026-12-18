@@ -10,3 +10,11 @@ __pycache__/
 *.bak
 *~
 tmp*.txt
+venv/
+env/
+.env/
+.vscode/
+.mypy_cache/
+.ruff_cache/
+.tox/
+pytest-cache-files-*/

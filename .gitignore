@@ -1,0 +1,12 @@
+.venv
+.idea
+__pycache__
+.pytest_cache
+.vs/
+__pycache__/
+*.pyc
+*.tmp
+*.temp
+*.bak
+*~
+tmp*.txt
